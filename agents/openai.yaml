@@ -1,0 +1,8 @@
+interface:
+  display_name: "Origin Publication Figures"
+  short_description: "Origin原生科研绘图、OPJU交付与投稿级视觉质检"
+  brand_color: "#3B6EA8"
+  default_prompt: "Use $origin-publication-figures to create an editable, publication-grade Origin figure and verify it at final size."
+policy:
+  allow_implicit_invocation: true
+
