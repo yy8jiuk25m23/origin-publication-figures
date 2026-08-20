@@ -1,0 +1,22 @@
+{
+  "iris": {
+    "url": "https://raw.githubusercontent.com/mwaskom/seaborn-data/master/iris.csv",
+    "source": "Seaborn example dataset repository: iris.csv"
+  },
+  "penguins": {
+    "url": "https://raw.githubusercontent.com/mwaskom/seaborn-data/master/penguins.csv",
+    "source": "Seaborn example dataset repository: penguins.csv"
+  },
+  "tips": {
+    "url": "https://raw.githubusercontent.com/mwaskom/seaborn-data/master/tips.csv",
+    "source": "Seaborn example dataset repository: tips.csv"
+  },
+  "fmri": {
+    "url": "https://raw.githubusercontent.com/mwaskom/seaborn-data/master/fmri.csv",
+    "source": "Seaborn example dataset repository: fmri.csv"
+  },
+  "flights": {
+    "url": "https://raw.githubusercontent.com/mwaskom/seaborn-data/master/flights.csv",
+    "source": "Seaborn example dataset repository: flights.csv"
+  }
+}
